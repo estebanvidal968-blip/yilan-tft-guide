@@ -1,218 +1,30 @@
 [
   {
-    "compId": "opgg-78228ec68d16815761177ded668cbbf9",
-    "versionId": "set18",
-    "name": "永恒之森 深红锋喙鸟",
-    "alias": "Elderwood Mama Beak",
+    "compId": "opgg-88cfcc62547738bdb48a58bc45c60bc7",
+    "versionId": "set19",
+    "name": "古典乐 烬",
+    "alias": "Classical Jhin",
     "tier": "T0",
     "coreChampions": [
-      "赫卡里姆",
-      "厄斐琉斯"
+      "烬",
+      "锤石"
     ],
     "traits": [
-      "婕拉 专属",
-      "召唤师",
-      "Rapidfire",
-      "格斗家",
-      "先锋",
-      "幽林",
-      "裂隙兽",
-      "月相",
-      "仙灵"
+      "Jazz19",
+      "Virtuosos19",
+      "Heartsteel19",
+      "Rn B19",
+      "Frontman19",
+      "Encore19",
+      "Bodyguard19",
+      "Arcanist19",
+      "Hitmaker19",
+      "Mosher19"
     ],
     "coreItems": [
-      "石像鬼石板甲",
-      "圣盾使的誓约",
-      "狂徒铠甲"
-    ],
-    "earlyGame": "",
-    "midGame": "",
-    "lateGame": "",
-    "counters": [],
-    "counteredBy": [],
-    "stationMapUrl": "",
-    "positionTip": "",
-    "aiComment": "裂隙兽石甲虫一身肉装顶在最前，靠反伤慢慢磨血，厄斐琉斯海妖加轻语在后排持续输出，婕拉大天使叠法强补魔法伤害，召唤师召唤物一起往前顶。前排能扛能磨，输出点分散，怕真实伤害和能越前排切后排的阵容。",
-    "positions": [
-      {
-        "champ": "赫卡里姆",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "圣盾使的誓约",
-          "狂徒铠甲"
-        ],
-        "row": 0,
-        "col": 2
-      },
-      {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 3
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 4
-      },
-      {
-        "champ": "阿利斯塔",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 5
-      },
-      {
-        "champ": "厄斐琉斯",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "无尽之刃",
-          "最后的轻语",
-          "红霸符"
-        ],
-        "row": 3,
-        "col": 1
-      },
-      {
-        "champ": "霞",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 3,
-        "col": 5
-      },
-      {
-        "champ": "婕拉",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "莫雷洛秘典",
-          "朔极之矛",
-          "虚空之杖"
-        ],
-        "row": 3,
-        "col": 6
-      }
-    ],
-    "roster": [
-      {
-        "champ": "霞",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "阿利斯塔",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "赫卡里姆",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "圣盾使的誓约",
-          "狂徒铠甲"
-        ]
-      },
-      {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "厄斐琉斯",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "无尽之刃",
-          "最后的轻语",
-          "红霸符"
-        ]
-      },
-      {
-        "champ": "婕拉",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "莫雷洛秘典",
-          "朔极之矛",
-          "虚空之杖"
-        ]
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      }
-    ],
-    "hasStation": true,
-    "stat": {
-      "opScore": 2.7880387561702666
-    },
-    "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局出石甲虫、锋喙鸟这类低费裂隙兽就该考虑这套，野怪爆了锁子甲、腰带能直接做肉装。幽林和召唤师来牌顺优先，符文拿加生命和双抗的战力类，或召唤师转职。石甲虫一费容易追三，中期血量很稳。",
-    "pickTips": "石甲虫是前排核心，薄暮法袍、坚定之心、日炎斗篷三件套给满，一费卡容易追三，越肉反伤越疼。厄斐琉斯是主输出，海妖之怒加最后的轻语必做，红霸符补重伤。婕拉副C大天使叠法强。前期用赫卡里姆、阿利斯塔这类格斗家打工过渡，石甲虫不来牌就转其他幽林体系。",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
-  },
-  {
-    "compId": "opgg-96aeda6509f73e075c028fbbfc984091",
-    "versionId": "set18",
-    "name": "峡谷野怪 茂凯",
-    "alias": "Riftbeast Maokai",
-    "tier": "T0",
-    "coreChampions": [
-      "远古巨龙",
-      "茂凯",
-      "德莱文"
-    ],
-    "traits": [
-      "顶级掠食者",
-      "绿父亲",
-      "茂凯 专属",
-      "德莱文 专属",
-      "翡翠",
-      "炼狱",
-      "重装战士",
-      "先锋",
-      "裂隙兽",
-      "幽林",
-      "处刑人",
-      "灵狐",
-      "召唤师"
-    ],
-    "coreItems": [
+      "死亡之刃",
       "无尽之刃",
-      "最后的轻语",
-      "强袭者的链枷"
+      "最后的轻语"
     ],
     "earlyGame": "",
     "midGame": "",
@@ -221,92 +33,39 @@
     "counteredBy": [],
     "stationMapUrl": "",
     "positionTip": "",
-    "aiComment": "远古巨龙与德莱文组成双物理核心：巨龙吃无尽、轻语、链枷打爆发，德莱文靠鬼索与海妖叠攻速持续输出；茂凯三件全肉顶在最前，负责给双核争取启动时间。怕前排被快速突破、核心还没起来就被冲掉。",
+    "aiComment": "烬配死亡之刃、无尽、轻语三件套在后排稳定收割，锤石带冕卫石像鬼顶在最前开团，内瑟斯补一手控制。低费三人组成型极快，Jazz 与 Heartsteel 羁绊提供攻速和坦度加成，前期就能锁血。怕对面强切后排或高护甲前排拖节奏。",
     "positions": [
       {
-        "champ": "塔里克",
+        "champ": "锤石",
         "cost": 2,
-        "carry": false,
+        "carry": true,
         "stars": 2,
-        "items": [],
+        "items": [
+          "冕卫",
+          "石像鬼石板甲",
+          "振奋盔甲"
+        ],
         "row": 0,
-        "col": 1
+        "col": 4
       },
       {
-        "champ": "阿木木",
+        "champ": "内瑟斯",
         "cost": 2,
         "carry": false,
         "stars": 2,
         "items": [],
-        "row": 0,
+        "row": 2,
         "col": 2
       },
       {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 3
-      },
-      {
-        "champ": "茂凯",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ],
-        "row": 0,
-        "col": 4
-      },
-      {
-        "champ": "凯南",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "夜之锋刃",
-          "正义之手",
-          "珠光护手"
-        ],
-        "row": 1,
-        "col": 3
-      },
-      {
-        "champ": "远古巨龙",
-        "cost": 7,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "无尽之刃",
-          "最后的轻语",
-          "强袭者的链枷"
-        ],
-        "row": 1,
-        "col": 4
-      },
-      {
-        "champ": "艾翁",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 3,
-        "col": 0
-      },
-      {
-        "champ": "德莱文",
+        "champ": "烬",
         "cost": 2,
         "carry": true,
         "stars": 2,
         "items": [
           "死亡之刃",
-          "鬼索的狂暴之刃",
-          "海妖之怒"
+          "无尽之刃",
+          "最后的轻语"
         ],
         "row": 3,
         "col": 6
@@ -314,69 +73,166 @@
     ],
     "roster": [
       {
-        "champ": "阿木木",
+        "champ": "内瑟斯",
         "cost": 2,
         "carry": false,
         "stars": 2,
         "items": []
       },
       {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "远古巨龙",
-        "cost": 7,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "无尽之刃",
-          "最后的轻语",
-          "强袭者的链枷"
-        ]
-      },
-      {
-        "champ": "艾翁",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "凯南",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "夜之锋刃",
-          "正义之手",
-          "珠光护手"
-        ]
-      },
-      {
-        "champ": "茂凯",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ]
-      },
-      {
-        "champ": "德莱文",
+        "champ": "烬",
         "cost": 2,
         "carry": true,
         "stars": 2,
         "items": [
           "死亡之刃",
-          "鬼索的狂暴之刃",
-          "海妖之怒"
+          "无尽之刃",
+          "最后的轻语"
         ]
+      },
+      {
+        "champ": "锤石",
+        "cost": 2,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "冕卫",
+          "石像鬼石板甲",
+          "振奋盔甲"
+        ]
+      }
+    ],
+    "hasStation": true,
+    "stat": {
+      "opScore": 5.329140461570577
+    },
+    "source": "国服实测",
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。",
+    "selectionGuide": "开局烬、锤石、内瑟斯来得顺就直接冲，野怪爆了大剑或拳套更稳。这三张都是低费卡，六人口前基本能凑齐二星，符文优先加攻速暴击的战力类或 Jazz 相关强化。血量稳住后攒钱上七补羁绊，不必早早硬 D。",
+    "pickTips": "烬是唯一主 C，死亡之刃、无尽之刃、最后的轻语优先做满，站最后一排角落避免被技能溅到。锤石追二并给冕卫、石像鬼石板甲、振奋盔甲，他开团的质量决定烬的输出环境。内瑟斯带控制装站锤石身后补一手。烬迟迟不来就先把装备给其他物理 C 过渡保血。"
+  },
+  {
+    "compId": "opgg-71d731e8487a45a19b87d785caf6a66a",
+    "versionId": "set19",
+    "name": "离子火花 金克丝",
+    "alias": "Ionic Spark Jinx",
+    "tier": "T0",
+    "coreChampions": [
+      "金克丝"
+    ],
+    "traits": [
+      "Jazz19",
+      "Rn B19",
+      "Arcanist19",
+      "重装战士",
+      "Illbeats19",
+      "Frontman19",
+      "Hitmaker19",
+      "Encore19",
+      "Ionic Spark19",
+      "Mosher19"
+    ],
+    "coreItems": [
+      "鬼索的狂暴之刃",
+      "无尽之刃",
+      "最后的轻语"
+    ],
+    "earlyGame": "",
+    "midGame": "",
+    "lateGame": "",
+    "counters": [],
+    "counteredBy": [],
+    "stationMapUrl": "",
+    "positionTip": "",
+    "aiComment": "金克丝靠鬼索叠攻速启动，无尽加轻语保证后排爆发，布隆带控制顶在前面给她争取输出时间。两人就能成型，Jazz 与 Arcanist 的加成让低人口战力很高，中期连胜能力强。缺点是前排偏薄，布隆倒了金克丝容易被贴脸。",
+    "positions": [
+      {
+        "champ": "布隆",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 3
+      },
+      {
+        "champ": "金克丝",
+        "cost": 2,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "鬼索的狂暴之刃",
+          "无尽之刃",
+          "最后的轻语"
+        ],
+        "row": 3,
+        "col": 6
+      }
+    ],
+    "roster": [
+      {
+        "champ": "布隆",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": []
+      },
+      {
+        "champ": "金克丝",
+        "cost": 2,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "鬼索的狂暴之刃",
+          "无尽之刃",
+          "最后的轻语"
+        ]
+      }
+    ],
+    "hasStation": true,
+    "stat": {
+      "opScore": 2.118227514310528
+    },
+    "source": "国服实测",
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。",
+    "selectionGuide": "开局金克丝或布隆来得早就能走这套，野怪爆了反曲弓、大剑直接做羊刀和无尽。低人口成型快，符文拿加攻速或 Jazz 羁绊强化，攒钱上人口补重装牌加厚前排。连胜滚起经济后很容易压制对面。",
+    "pickTips": "金克丝是主 C，鬼索的狂暴之刃必须第一件做，无尽之刃和最后的轻语补爆发与破甲，站位放最后一排靠边。布隆追二并给肉装或控制装，他是这套唯一前排，站得住金克丝才安全。前期用低费重装打工过渡，金克丝二星后就能稳住局面。"
+  },
+  {
+    "compId": "opgg-a7bbb81dc0861fb3133bfed3950b6749",
+    "versionId": "set19",
+    "name": "主宰 薇恩",
+    "alias": "Juggernaut Vayne",
+    "tier": "T0",
+    "coreChampions": [],
+    "traits": [
+      "崔斯特 专属",
+      "Trickshot19",
+      "重装战士",
+      "Renegade19",
+      "Pentakill19",
+      "Ocean Song19",
+      "Demon Vision19"
+    ],
+    "coreItems": [],
+    "earlyGame": "",
+    "midGame": "",
+    "lateGame": "",
+    "counters": [],
+    "counteredBy": [],
+    "stationMapUrl": "",
+    "positionTip": "",
+    "aiComment": "崔斯特专属强化是这套的核心，配合 Trickshot 的弹射让后排输出覆盖面很广；纳尔、塔里克、约里克撑起重装前排，派克补控制链。阵容控制和坦度都够，团战容错高。怕对面高爆发先手秒掉核心，或控制太多打断输出。",
+    "positions": [],
+    "roster": [
+      {
+        "champ": "纳尔",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": []
       },
       {
         "champ": "塔里克",
@@ -384,41 +240,65 @@
         "carry": false,
         "stars": 2,
         "items": []
+      },
+      {
+        "champ": "约里克",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": []
+      },
+      {
+        "champ": "派克",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": [
+          "夜之锋刃",
+          "正义之手",
+          "斯特拉克的挑战护手"
+        ]
+      },
+      {
+        "champ": "崔斯特",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": []
       }
     ],
-    "hasStation": true,
+    "hasStation": false,
     "stat": {
-      "opScore": 1.9517078186437873
+      "opScore": 2.0064685381523306
     },
     "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局艾翁、茂凯这类低费先锋或重装来得顺，或野怪爆了拳套、弓，就可以往这套靠。前期用茂凯加阿木木加塔里克撑血量稳住，符文优先攻速暴击类战力和经济类，攒钱上八找远古巨龙。巨龙迟迟不来就先做德莱文二星过渡保分。",
-    "pickTips": "远古巨龙是终点核心，八人口前别硬 D，用茂凯、凯南打工锁血。装备优先给巨龙凑齐无尽加轻语，第三件在链枷和复活甲之间按局势选。茂凯的肉装要尽早满，他站不住整套输出就没环境。德莱文拿鬼索海妖做副核，能兜底也能分担伤害。",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。",
+    "selectionGuide": "开局拿到崔斯特专属或 Trickshot 相关强化就能定方向，前期纳尔、塔里克这类低费重装容易二星。符文优先专属强化和重装羁绊，稳血攒钱上八找齐五张成型卡。前排先成型，中期靠控制链就能稳住血量。",
+    "pickTips": "崔斯特是绝对核心，专属纹章和 Trickshot 强化拿到后战力质变，装备优先级最高。纳尔、约里克、塔里克尽量追二并堆肉装，三层重装前排是所有输出的根基。派克带控制装补开团。核心不来就先用其他远程 C 带装备过渡，别在八人口前硬 D。"
   },
   {
-    "compId": "opgg-564efd4bc644d584ceb5986205ebd56e",
-    "versionId": "set18",
-    "name": "永恒之森 提莫",
-    "alias": "Elderwood Teemo",
+    "compId": "opgg-e95522aecaad50c2cf8ea119c1c38302",
+    "versionId": "set19",
+    "name": "K/DA 妮蔻",
+    "alias": "K/DA Neeko",
     "tier": "T0",
     "coreChampions": [
-      "阿利斯塔",
-      "提莫"
+      "古拉加斯"
     ],
     "traits": [
-      "召唤师",
-      "格斗家",
-      "先锋",
-      "咒术师",
-      "幽林",
-      "灵狐",
-      "魔女",
-      "黑荆棘",
-      "裂隙兽"
+      "Seraphine19 Indie",
+      "KDA19",
+      "重装战士",
+      "Prodigy19",
+      "Bodyguard19",
+      "True Damage19",
+      "Renegade19",
+      "Manager19",
+      "Encore19"
     ],
     "coreItems": [
-      "石像鬼石板甲",
+      "冕卫",
       "石像鬼石板甲",
       "狂徒铠甲"
     ],
@@ -429,167 +309,143 @@
     "counteredBy": [],
     "stationMapUrl": "",
     "positionTip": "",
-    "aiComment": "召唤师体系靠阿利斯塔一个人扛住全场：双石像鬼配狂徒把坦度堆到极限，站在最前吃满第一波爆发；提莫在后排用珠光护手、朔极之矛和强袭者的链枷持续丢技能，越打越疼；莫甘娜莫雷洛秘典配虚空之杖补重伤和法穿，赫卡里姆与维迦负责控制和收割。缺点是输出全靠提莫单点，怕真实伤害和能越过前排的刺客。",
-    "positions": [
-      {
-        "champ": "阿利斯塔",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "石像鬼石板甲",
-          "狂徒铠甲"
-        ],
-        "row": 0,
-        "col": 3
-      },
-      {
-        "champ": "莫甘娜",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "适应性头盔",
-          "莫雷洛秘典",
-          "虚空之杖"
-        ],
-        "row": 2,
-        "col": 3
-      },
-      {
-        "champ": "赫卡里姆",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 2,
-        "col": 4
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 2,
-        "col": 5
-      },
-      {
-        "champ": "提莫",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "珠光护手",
-          "朔极之矛",
-          "强袭者的链枷"
-        ],
-        "row": 3,
-        "col": 0
-      },
-      {
-        "champ": "维迦",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 3,
-        "col": 6
-      }
-    ],
+    "aiComment": "古拉加斯穿冕卫、石像鬼、狂徒三件肉装站最前，靠 KDA 与护卫羁绊撑住场面，莉莉娅和艾克在后排补法术伤害和控场。前排极硬、控制链完整，打持续消耗很稳。缺点是输出点偏少，遇高魔抗或续航强的阵容会拖很久。",
+    "positions": [],
     "roster": [
       {
-        "champ": "维迦",
+        "champ": "莉莉娅",
         "cost": 3,
         "carry": false,
         "stars": 2,
         "items": []
       },
       {
-        "champ": "阿利斯塔",
+        "champ": "古拉加斯",
         "cost": 3,
         "carry": true,
         "stars": 2,
         "items": [
-          "石像鬼石板甲",
+          "冕卫",
           "石像鬼石板甲",
           "狂徒铠甲"
         ]
       },
       {
-        "champ": "提莫",
+        "champ": "艾克",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": []
+      },
+      {
+        "champ": "蕾欧娜",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": []
+      }
+    ],
+    "hasStation": false,
+    "stat": {
+      "opScore": 1.3915932010484184
+    },
+    "source": "国服实测",
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。",
+    "selectionGuide": "开局蕾欧娜、莉莉娅这类低费护卫或法系来得顺，或野怪爆了腰带、锁子甲，就可以往这套靠。KDA 来牌顺优先，符文拿护卫转职或加双抗的战力类。前排成型快，中期基本不掉血，攒钱上八补艾克二星。",
+    "pickTips": "古拉加斯是前排核心，冕卫、石像鬼石板甲、狂徒铠甲三件肉装尽早给满，追二后血量质变。莉莉娅和艾克补法术输出，虚空之杖破高魔抗很关键。蕾欧娜跟古拉加斯组成双护卫，控制链能连起来。古拉加斯不来牌就先用其他低费护卫顶前排过渡。"
+  },
+  {
+    "compId": "opgg-8a9116931aca83faec8ada666d19f584",
+    "versionId": "set19",
+    "name": "高能流行 吉格斯",
+    "alias": "Hyperpop Ziggs",
+    "tier": "T0",
+    "coreChampions": [],
+    "traits": [
+      "Glitter Bomb19",
+      "Garen19 专属",
+      "Seraphine19 Indie",
+      "提莫 专属",
+      "Choreographer19",
+      "Frontman19",
+      "Arcanist19",
+      "Demon Vision19",
+      "Hitmaker19",
+      "Swiftstriker19"
+    ],
+    "coreItems": [],
+    "earlyGame": "",
+    "midGame": "",
+    "lateGame": "",
+    "counters": [],
+    "counteredBy": [],
+    "stationMapUrl": "",
+    "positionTip": "",
+    "aiComment": "提莫专属配合 Glitter Bomb 羁绊提供持续的范围伤害，崔丝塔娜在后面补物理输出，璐璐负责辅助和保人。这套靠羁绊加成打消耗，成型人口低、前期很强。怕对面高爆发切入直接秒掉后排两核，也怕控制打断提莫的持续输出。",
+    "positions": [],
+    "roster": [
+      {
+        "champ": "璐璐",
         "cost": 3,
-        "carry": true,
+        "carry": false,
+        "stars": 2,
+        "items": []
+      },
+      {
+        "champ": "崔丝塔娜",
+        "cost": 3,
+        "carry": false,
+        "stars": 2,
+        "items": []
+      },
+      {
+        "champ": "提莫",
+        "cost": 2,
+        "carry": false,
         "stars": 2,
         "items": [
           "珠光护手",
           "朔极之矛",
           "强袭者的链枷"
         ]
-      },
-      {
-        "champ": "赫卡里姆",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "莫甘娜",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "适应性头盔",
-          "莫雷洛秘典",
-          "虚空之杖"
-        ]
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": []
       }
     ],
-    "hasStation": true,
+    "hasStation": false,
     "stat": {
-      "opScore": 1.5457658972513773
+      "opScore": 1.3911939712236496
     },
     "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局来阿利斯塔这类低费格斗家，或者野怪爆了大棒、反曲弓就该考虑这套。提莫顺牌就直冲，符文优先咒术师转职和加法强的战力类，经济好能存钱上八去追提莫和阿利斯塔二星。前排成型快，中期稳血能力很强。",
-    "pickTips": "提莫是输出核心，八人口前别硬 D，先用阿利斯塔莫甘娜打工过渡。阿利斯塔优先追二并给满肉装，双石像鬼让他站得住提莫才有输出环境。装备先做珠光护手和朔极之矛，法强叠起来后期越打越疼。提莫一直不来牌就转其他召唤师体系保血。",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。",
+    "selectionGuide": "开局提莫或崔丝塔娜来得早，或野怪爆了弓、大棒，就可以走这套。专属强化和 Glitter Bomb 羁绊是关键，符文拿相关战力类和攻速加成。低人口就能成型，连胜滚经济后上人口补羁绊上限。",
+    "pickTips": "提莫是核心，专属强化拿到后战力质变，装备优先法强和法穿，站位靠后别被第一波技能打到。崔丝塔娜补物理输出，羊刀和轻语性价比高。璐璐放中间给后排加攻速和护盾。前期用低费高能流行牌打工，提莫不来就先养崔丝塔娜保血。"
   },
   {
-    "compId": "opgg-e79e0b44fb8b780e395642c6c706fc35",
-    "versionId": "set18",
-    "name": "日蚀骑士 芸阿娜",
-    "alias": "Solar Yunara",
+    "compId": "opgg-f5760254a6ef7cf04b463acdc092715c",
+    "versionId": "set19",
+    "name": "舞者 佛耶戈",
+    "alias": "Slayer Viego",
     "tier": "T0",
     "coreChampions": [
-      "卡尔玛",
-      "瑟庄妮"
+      "阿木木",
+      "薇古丝"
     ],
     "traits": [
-      "圣盾",
-      "处刑人",
-      "召唤师",
-      "咒术师",
-      "重装战士",
-      "花绽",
-      "黑荆棘",
-      "Rapidfire",
-      "幽林",
-      "护卫"
+      "Mosher19",
+      "阿木木 专属",
+      "Garen19 专属",
+      "Choreographer19",
+      "Heartsteel19",
+      "Ionic Spark19",
+      "Demon Vision19",
+      "Pentakill19",
+      "True Damage19"
     ],
     "coreItems": [
-      "蓝霸符",
-      "珠光护手",
-      "灭世者的死亡之帽"
+      "薄暮法袍",
+      "石像鬼石板甲",
+      "日炎斗篷"
     ],
     "earlyGame": "",
     "midGame": "",
@@ -598,252 +454,61 @@
     "counteredBy": [],
     "stationMapUrl": "",
     "positionTip": "",
-    "aiComment": "圣盾配咒术师的双核体系：卡尔玛吃蓝霸符、珠光护手和灭世者的死亡之帽把法强拉满，一套技能就能清掉后排；瑟庄妮石像鬼加振奋和狂徒顶在最前吸收第一波伤害，蕾欧娜与约里克把前排厚度补上，凯尔在侧翼补持续输出。爆发极高但启动偏慢，怕卡尔玛起手被切，也怕真实伤害直接穿掉瑟庄妮。",
+    "aiComment": "阿木木带薄暮法袍、石像鬼、日炎三件肉装顶在最前开大控场，薇古丝夜之锋刃保命配无尽打爆发，凯隐、亚索、永恩靠舞者羁绊补持续输出。控制足、输出点分散，团战容错高。怕对面真伤或越过前排直接切后排。",
     "positions": [
       {
-        "champ": "瑟庄妮",
+        "champ": "阿木木",
         "cost": 3,
         "carry": true,
         "stars": 2,
         "items": [
+          "薄暮法袍",
           "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
+          "日炎斗篷"
         ],
         "row": 0,
         "col": 3
       },
       {
-        "champ": "蕾欧娜",
-        "cost": 3,
+        "champ": "凯隐",
+        "cost": 2,
         "carry": false,
         "stars": 2,
         "items": [],
-        "row": 1,
-        "col": 2
-      },
-      {
-        "champ": "约里克",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 2,
-        "col": 3
-      },
-      {
-        "champ": "卡尔玛",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "蓝霸符",
-          "珠光护手",
-          "灭世者的死亡之帽"
-        ],
         "row": 3,
         "col": 0
       },
       {
-        "champ": "凯尔",
-        "cost": 3,
+        "champ": "亚索",
+        "cost": 2,
         "carry": false,
         "stars": 2,
-        "items": [],
+        "items": [
+          "饮血剑",
+          "斯特拉克的挑战护手",
+          "泰坦的坚决"
+        ],
         "row": 3,
-        "col": 3
-      }
-    ],
-    "roster": [
-      {
-        "champ": "蕾欧娜",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "约里克",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "卡尔玛",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "蓝霸符",
-          "珠光护手",
-          "灭世者的死亡之帽"
-        ]
-      },
-      {
-        "champ": "凯尔",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "瑟庄妮",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ]
-      }
-    ],
-    "hasStation": true,
-    "stat": {
-      "opScore": 1.2744512050912686
-    },
-    "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局来蕾欧娜、约里克这类低费圣盾或重装，或者野怪爆了眼泪、大棒就该考虑这套。卡尔玛顺牌就直冲，符文优先咒术师转职和加双抗的战力类，经济好能存钱上八去追卡尔玛和瑟庄妮二星。前排成型快，中期很稳血。",
-    "pickTips": "卡尔玛是唯一的真核，八人口前别硬 D，先用蕾欧娜约里克打工过渡。瑟庄妮优先追二并给满肉装，她站得住卡尔玛才有输出环境。装备先做蓝霸符和珠光护手，法强叠起来后期一套秒人。卡尔玛迟迟不来牌就转其他圣盾体系保血，不要在七人口赌到死。",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
-  },
-  {
-    "compId": "opgg-63f8b64181d2cb89afee42cf22378557",
-    "versionId": "set18",
-    "name": "重装战士 拉露恩",
-    "alias": "Vanguard Alune",
-    "tier": "T0",
-    "coreChampions": [
-      "莫甘娜",
-      "锋喙鸟",
-      "阿露恩"
-    ],
-    "traits": [
-      "阿露恩 专属",
-      "绿父亲",
-      "翡翠",
-      "先锋",
-      "花灵",
-      "月相",
-      "咒术师",
-      "护卫",
-      "仙灵",
-      "召唤师",
-      "杀手",
-      "幽林",
-      "魔女",
-      "重装战士",
-      "裂隙兽"
-    ],
-    "coreItems": [
-      "海克斯科技枪刃",
-      "莫雷洛秘典",
-      "虚空之杖"
-    ],
-    "earlyGame": "",
-    "midGame": "",
-    "lateGame": "",
-    "counters": [],
-    "counteredBy": [],
-    "stationMapUrl": "",
-    "positionTip": "",
-    "aiComment": "阿露恩是这套的主核，莫雷洛上重伤、虚空之杖破魔抗、朔极之矛加快起手，靠阿露恩专属与翡翠羁绊持续输出；莫甘娜吃法强装当副核，塔里克、洛、艾翁配费德提克把前排站满替她铺场。九人口才凑得齐完整羁绊，怕中期掉血太快、也怕阿露恩被切后排。",
-    "positions": [
-      {
-        "champ": "洛",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 1
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "适应性头盔",
-          "圣盾使的誓约",
-          "圣盾使的誓约"
-        ],
-        "row": 0,
-        "col": 3
-      },
-      {
-        "champ": "塔里克",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ],
-        "row": 0,
-        "col": 4
-      },
-      {
-        "champ": "莉莉娅",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 6
-      },
-      {
-        "champ": "费德提克",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 1,
         "col": 2
       },
       {
-        "champ": "黛安娜",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 1,
-        "col": 3
-      },
-      {
-        "champ": "莫甘娜",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "海克斯科技枪刃",
-          "莫雷洛秘典",
-          "虚空之杖"
-        ],
-        "row": 1,
-        "col": 4
-      },
-      {
-        "champ": "艾翁",
+        "champ": "永恩",
         "cost": 2,
         "carry": false,
         "stars": 2,
         "items": [],
         "row": 3,
-        "col": 5
+        "col": 3
       },
       {
-        "champ": "阿露恩",
-        "cost": 2,
+        "champ": "薇古丝",
+        "cost": 3,
         "carry": true,
         "stars": 2,
         "items": [
-          "珠光护手",
-          "朔极之矛",
-          "强袭者的链枷"
+          "夜之锋刃",
+          "正义之手",
+          "无尽之刃"
         ],
         "row": 3,
         "col": 6
@@ -851,120 +516,90 @@
     ],
     "roster": [
       {
-        "champ": "洛",
+        "champ": "凯隐",
         "cost": 2,
         "carry": false,
         "stars": 2,
         "items": []
       },
       {
-        "champ": "黛安娜",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "费德提克",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "莉莉娅",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "莫甘娜",
-        "cost": 2,
+        "champ": "阿木木",
+        "cost": 3,
         "carry": true,
         "stars": 2,
         "items": [
-          "海克斯科技枪刃",
-          "莫雷洛秘典",
-          "虚空之杖"
-        ]
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "适应性头盔",
-          "圣盾使的誓约",
-          "圣盾使的誓约"
-        ]
-      },
-      {
-        "champ": "阿露恩",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "珠光护手",
-          "朔极之矛",
-          "强袭者的链枷"
-        ]
-      },
-      {
-        "champ": "艾翁",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "塔里克",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
+          "薄暮法袍",
           "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
+          "日炎斗篷"
         ]
+      },
+      {
+        "champ": "薇古丝",
+        "cost": 3,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "夜之锋刃",
+          "正义之手",
+          "无尽之刃"
+        ]
+      },
+      {
+        "champ": "亚索",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": [
+          "饮血剑",
+          "斯特拉克的挑战护手",
+          "泰坦的坚决"
+        ]
+      },
+      {
+        "champ": "永恩",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": []
       }
     ],
     "hasStation": true,
     "stat": {
-      "opScore": 1.203151183717451
+      "opScore": 1.0694852743402472
     },
     "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局莫甘娜、莉莉娅这类低费法系牌顺，或野怪爆了无用大棒、女神之泪就该考虑这套。符文优先翡翠、仙灵相关的转职和加法强的战力类，经济好就存钱上九凑齐羁绊。中期靠低费法系打工稳血，别急着找高费。",
-    "pickTips": "阿露恩是主核，八人口前别硬 D，用莫甘娜配莉莉娅打工过渡。装备先做莫雷洛保证中期强度，再补虚空之杖和朔极之矛打后期；前排优先给塔里克补肉装站满，阿露恩才有输出环境。牌不顺就转其他法系体系保血。",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。",
+    "selectionGuide": "开局阿木木或薇古丝来得顺，或野怪爆了锁子甲、拳套，就可以往这套靠。Mosher 与 Heartsteel 羁绊顺优先，符文拿舞者转职或加双抗的战力类。前排阿木木成型快，中期靠控制链稳血，攒钱上八追薇古丝二星。",
+    "pickTips": "阿木木是开团核心，薄暮法袍、石像鬼石板甲、日炎斗篷三件尽早给满，他大招命中的人数直接决定团战结果。薇古丝主输出，夜之锋刃防秒，正义之手和无尽补爆发。凯隐、亚索、永恩站两侧靠舞者羁绊拉扯。阿木木不来就先用其他控制前排过渡。"
   },
   {
-    "compId": "opgg-cd2ff8ee4b6b682adfd9e77363573881",
-    "versionId": "set18",
-    "name": "魔战士 雷恩加尔",
-    "alias": "Adaptor Rengar",
+    "compId": "opgg-aae94913fd2e67d265103b8105565663",
+    "versionId": "set19",
+    "name": "离子火花 金克丝",
+    "alias": "Ionic Spark Jinx",
     "tier": "T0",
     "coreChampions": [
-      "易",
-      "蔚"
+      "金克丝",
+      "格温"
     ],
     "traits": [
-      "Rival",
-      "腐蚀",
-      "适应体",
-      "格斗家",
+      "Ionic Spark19",
+      "格温 专属",
+      "厄运小姐 专属",
+      "Frontman19",
+      "Hitmaker19",
+      "Bodyguard19",
+      "Arcanist19",
       "重装战士",
-      "召唤师",
-      "原始",
-      "花绽",
-      "裂隙兽"
+      "Renegade19",
+      "KDA19",
+      "Manager19"
     ],
     "coreItems": [
-      "夜之锋刃",
       "鬼索的狂暴之刃",
-      "泰坦的坚决"
+      "无尽之刃",
+      "最后的轻语"
     ],
     "earlyGame": "",
     "midGame": "",
@@ -973,281 +608,60 @@
     "counteredBy": [],
     "stationMapUrl": "",
     "positionTip": "",
-    "aiComment": "易和奈德丽的双物理核心：易吃鬼索的狂暴之刃叠攻速，配夜之锋刃和泰坦的坚决持续输出越打越快；奈德丽无尽之刃配朔极之矛和斯特拉克补爆发与续航；蔚薄暮法袍石像鬼日炎顶在最前，约里克和瑟提把前排补齐。格斗家和重装战士叠起来坦度不错，怕高护甲阵容把物理输出吃干净，也怕易起手就被集火。",
+    "aiComment": "金克丝鬼索叠攻速打持续物理输出，格温正义之手配珠光、灭世者打法术爆发，双 C 一物一法让对面很难同时针对；伊莉丝和蕾欧娜顶前排。输出全面，但双 C 都要装备，中期装备分配压力较大。",
     "positions": [
       {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 1
-      },
-      {
-        "champ": "约里克",
+        "champ": "格温",
         "cost": 2,
-        "carry": false,
+        "carry": true,
         "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 2
-      },
-      {
-        "champ": "瑟提",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
+        "items": [
+          "正义之手",
+          "珠光护手",
+          "灭世者的死亡之帽"
+        ],
+        "row": 1,
         "col": 3
       },
       {
-        "champ": "蔚",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ],
-        "row": 0,
-        "col": 5
-      },
-      {
-        "champ": "易",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "夜之锋刃",
-          "鬼索的狂暴之刃",
-          "泰坦的坚决"
-        ],
-        "row": 1,
-        "col": 6
-      },
-      {
-        "champ": "奈德丽",
+        "champ": "蕾欧娜",
         "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "鬼索的狂暴之刃",
-          "珠光护手",
-          "灭世者的死亡之帽"
-        ],
-        "row": 3,
-        "col": 0
-      },
-      {
-        "champ": "克格莫",
-        "cost": 3,
         "carry": false,
         "stars": 2,
         "items": [],
-        "row": 3,
-        "col": 6
-      }
-    ],
-    "roster": [
-      {
-        "champ": "约里克",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
+        "row": 1,
+        "col": 4
       },
-      {
-        "champ": "易",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "夜之锋刃",
-          "鬼索的狂暴之刃",
-          "泰坦的坚决"
-        ]
-      },
-      {
-        "champ": "克格莫",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "蔚",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ]
-      },
-      {
-        "champ": "瑟提",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "奈德丽",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "鬼索的狂暴之刃",
-          "珠光护手",
-          "灭世者的死亡之帽"
-        ]
-      }
-    ],
-    "hasStation": true,
-    "stat": {
-      "opScore": 0.8384923490584771
-    },
-    "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局来蔚、瑟提这类低费格斗家，或者野怪爆了反曲弓、拳套就该考虑这套。易顺牌就直冲，符文优先格斗家转职和加攻速的战力类，经济好能存钱上八去追易二星。中期靠格斗家过渡很稳，血量压力小。",
-    "pickTips": "易是这套的绝对核心，八人口前别硬 D，先用蔚瑟提打工过渡。蔚优先追二并给满肉装，她站得住易才有输出环境。装备先做鬼索和夜之锋刃，攻速叠起来后期滚雪球。易一直不来牌就转其他格斗家体系保血。",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
-  },
-  {
-    "compId": "opgg-80c87fc58f8286ad9209df87d89d3d91",
-    "versionId": "set18",
-    "name": "重装战士 拉露恩",
-    "alias": "Vanguard Alune",
-    "tier": "T0",
-    "coreChampions": [
-      "莫甘娜",
-      "阿露恩",
-      "远古巨龙"
-    ],
-    "traits": [
-      "阿露恩 专属",
-      "顶级掠食者",
-      "翡翠",
-      "先锋",
-      "月相",
-      "咒术师",
-      "召唤师",
-      "魔女",
-      "裂隙兽",
-      "杀手"
-    ],
-    "coreItems": [
-      "适应性头盔",
-      "莫雷洛秘典",
-      "虚空之杖"
-    ],
-    "earlyGame": "",
-    "midGame": "",
-    "lateGame": "",
-    "counters": [],
-    "counteredBy": [],
-    "stationMapUrl": "",
-    "positionTip": "",
-    "aiComment": "莫甘娜饮血莫雷洛虚空之杖边打边回血，阿露恩珠光纳什朔极叠法强打持续输出，远古巨龙压阵补物理爆发，是一套三核混伤体系。怕装备分散、三核都没成型就被逐个击破。",
-    "positions": [
       {
         "champ": "伊莉丝",
         "cost": 2,
         "carry": false,
         "stars": 2,
         "items": [],
-        "row": 0,
-        "col": 1
-      },
-      {
-        "champ": "塔里克",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 2
-      },
-      {
-        "champ": "黛安娜",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
+        "row": 2,
         "col": 3
       },
       {
-        "champ": "锋喙鸟",
-        "cost": 1,
+        "champ": "厄运小姐",
+        "cost": 2,
         "carry": false,
         "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "圣盾使的誓约",
-          "狂徒铠甲"
-        ],
-        "row": 0,
+        "items": [],
+        "row": 3,
         "col": 4
       },
       {
-        "champ": "莫甘娜",
+        "champ": "金克丝",
         "cost": 2,
         "carry": true,
         "stars": 2,
         "items": [
-          "适应性头盔",
-          "莫雷洛秘典",
-          "虚空之杖"
-        ],
-        "row": 1,
-        "col": 2
-      },
-      {
-        "champ": "远古巨龙",
-        "cost": 7,
-        "carry": true,
-        "stars": 2,
-        "items": [
+          "鬼索的狂暴之刃",
           "无尽之刃",
-          "最后的轻语",
-          "强袭者的链枷"
-        ],
-        "row": 1,
-        "col": 3
-      },
-      {
-        "champ": "阿露恩",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "珠光护手",
-          "纳什之牙",
-          "朔极之矛"
+          "最后的轻语"
         ],
         "row": 3,
-        "col": 0
-      },
-      {
-        "champ": "卡西奥佩娅",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 3,
-        "col": 1
+        "col": 6
       }
     ],
     "roster": [
@@ -1259,65 +673,36 @@
         "items": []
       },
       {
-        "champ": "卡西奥佩娅",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "黛安娜",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "莫甘娜",
+        "champ": "金克丝",
         "cost": 2,
         "carry": true,
         "stars": 2,
         "items": [
-          "适应性头盔",
-          "莫雷洛秘典",
-          "虚空之杖"
-        ]
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "圣盾使的誓约",
-          "狂徒铠甲"
-        ]
-      },
-      {
-        "champ": "阿露恩",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "珠光护手",
-          "纳什之牙",
-          "朔极之矛"
-        ]
-      },
-      {
-        "champ": "远古巨龙",
-        "cost": 7,
-        "carry": true,
-        "stars": 2,
-        "items": [
+          "鬼索的狂暴之刃",
           "无尽之刃",
-          "最后的轻语",
-          "强袭者的链枷"
+          "最后的轻语"
         ]
       },
       {
-        "champ": "塔里克",
+        "champ": "蕾欧娜",
+        "cost": 2,
+        "carry": false,
+        "stars": 2,
+        "items": []
+      },
+      {
+        "champ": "格温",
+        "cost": 2,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "正义之手",
+          "珠光护手",
+          "灭世者的死亡之帽"
+        ]
+      },
+      {
+        "champ": "厄运小姐",
         "cost": 2,
         "carry": false,
         "stars": 2,
@@ -1326,197 +711,13 @@
     ],
     "hasStation": true,
     "stat": {
-      "opScore": 0.7035185857362016
+      "opScore": 0.5002302338099619
     },
     "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局来莫甘娜、阿露恩，或野怪爆了法强散件，就可以往这套走。前中期用伊莉丝、卡西奥佩娅、黛安娜撑羁绊，符文优先法强类和经济类。七人口先出两核，八级再找远古巨龙收尾。",
-    "pickTips": "莫甘娜优先做饮血和莫雷洛，保证续航与穿透；阿露恩拿到珠光纳什打持续。远古巨龙是上限，但别为了等他把前两核的装备拖住。锋喙鸟作为一费前排可以早点追三，性价比很高。",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
-  },
-  {
-    "compId": "opgg-91fa8a5b041869b676179aa7841c6780",
-    "versionId": "set18",
-    "name": "迅捷射手 瑟庄妮",
-    "alias": "Rapidfire Sejuani",
-    "tier": "T0",
-    "coreChampions": [
-      "凯尔",
-      "瑟庄妮",
-      "厄斐琉斯"
-    ],
-    "traits": [
-      "圣盾",
-      "Rapidfire",
-      "炼狱",
-      "月相",
-      "护卫",
-      "重装战士",
-      "杀手",
-      "先锋"
-    ],
-    "coreItems": [
-      "鬼索的狂暴之刃",
-      "珠光护手",
-      "灭世者的死亡之帽"
-    ],
-    "earlyGame": "",
-    "midGame": "",
-    "lateGame": "",
-    "counters": [],
-    "counteredBy": [],
-    "stationMapUrl": "",
-    "positionTip": "",
-    "aiComment": "凯尔吃鬼索叠攻速、珠光护手配死亡帽把法强拉满，是这套唯一的输出点；蕾欧娜、瑟庄妮、慎、阿木木四前排站成一堵墙替她拖时间。怕凯尔起手被切，也怕攻速还没叠起来前排先崩。",
-    "positions": [
-      {
-        "champ": "瑟庄妮",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ],
-        "row": 0,
-        "col": 4
-      },
-      {
-        "champ": "蕾欧娜",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 1,
-        "col": 2
-      },
-      {
-        "champ": "黛安娜",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 1,
-        "col": 3
-      },
-      {
-        "champ": "慎",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 2,
-        "col": 3
-      },
-      {
-        "champ": "阿木木",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 2,
-        "col": 4
-      },
-      {
-        "champ": "厄斐琉斯",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "死亡之刃",
-          "鬼索的狂暴之刃",
-          "海妖之怒"
-        ],
-        "row": 3,
-        "col": 5
-      },
-      {
-        "champ": "凯尔",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "鬼索的狂暴之刃",
-          "珠光护手",
-          "灭世者的死亡之帽"
-        ],
-        "row": 3,
-        "col": 6
-      }
-    ],
-    "roster": [
-      {
-        "champ": "蕾欧娜",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "凯尔",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "鬼索的狂暴之刃",
-          "珠光护手",
-          "灭世者的死亡之帽"
-        ]
-      },
-      {
-        "champ": "瑟庄妮",
-        "cost": 3,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ]
-      },
-      {
-        "champ": "慎",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "黛安娜",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "厄斐琉斯",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "死亡之刃",
-          "鬼索的狂暴之刃",
-          "海妖之怒"
-        ]
-      },
-      {
-        "champ": "阿木木",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      }
-    ],
-    "hasStation": true,
-    "stat": {
-      "opScore": 0.6345873904591829
-    },
-    "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局来蕾欧娜、慎这类低费圣盾护卫，或野怪爆了反曲弓、无用大棒就该考虑这套。前排顺就直冲，符文优先圣盾转职和加攻速、法强的战力类，经济好能存钱上八找凯尔二星。中期靠前排稳血，后期靠凯尔收割。",
-    "pickTips": "凯尔是唯一真核，装备优先鬼索，攻速叠起来才有输出。前排给瑟庄妮、阿木木补肉装，站得住凯尔才有输出环境。八人口前别硬 D，用圣盾护卫打工过渡；凯尔一直不来牌就转其他圣盾体系保血。",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。",
+    "selectionGuide": "开局金克丝、格温来牌顺，或野怪爆了反曲弓和大棒就能冲。Ionic Spark 与格温专属是关键羁绊，符文拿专属强化和法术战力类。前排用伊莉丝、蕾欧娜低费过渡，攒钱上八找双 C 二星。",
+    "pickTips": "金克丝和格温是两个核心，金克丝优先鬼索、无尽、轻语，格温拿正义之手、珠光护手、灭世者，装备要兼顾物理和法术两条线。蕾欧娜和伊莉丝追二堆肉装顶前排。厄运小姐补第三输出点。只来一个 C 就先集中资源养它，别硬等双 C 导致战力真空。"
   },
   {
     "versionId": "set18",
@@ -1653,31 +854,29 @@
     "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
   },
   {
-    "compId": "opgg-ec4c737b5836635daa916e4510e45196",
-    "versionId": "set18",
-    "name": "峡谷野怪 绯红印记树怪",
-    "alias": "Riftbeast Brambleback",
+    "compId": "opgg-2c320cb44776580e054f3971e55568a3",
+    "versionId": "set19",
+    "name": "主宰 艾希",
+    "alias": "Juggernaut Ashe",
     "tier": "T1",
     "coreChampions": [
-      "石甲虫",
-      "石甲虫",
-      "石甲虫"
+      "艾希",
+      "璐璐"
     ],
     "traits": [
-      "裂隙兽",
-      "召唤师",
-      "杀手",
-      "猎手",
-      "Rapidfire",
-      "适应体",
-      "格斗家",
       "重装战士",
-      "先锋"
+      "Arcanist19",
+      "Swiftstriker19",
+      "Glitter Bomb19",
+      "Choreographer19",
+      "Ocean Song19",
+      "Ionic Spark19",
+      "Pentakill19"
     ],
     "coreItems": [
-      "蓝霸符",
-      "珠光护手",
-      "灭世者的死亡之帽"
+      "死亡之刃",
+      "无尽之刃",
+      "最后的轻语"
     ],
     "earlyGame": "",
     "midGame": "",
@@ -1686,154 +885,92 @@
     "counteredBy": [],
     "stationMapUrl": "",
     "positionTip": "",
-    "aiComment": "以石甲虫、石甲虫、石甲虫为核心的裂隙兽、召唤师、杀手体系（T1）。数据为 OP.GG 实时统计，具体运营请见站位与装备建议。",
-    "positions": [
+    "aiComment": "艾希死亡之刃、无尽、轻语三件套在后排打物理爆发，璐璐大天使、蓝霸符、朔极之矛堆法强和回蓝打持续输出，塔里克与约里克撑起重装前排。双远程输出环境稳定，怕能越过前排的刺客或高爆发先手。",
+    "positions": [],
+    "roster": [
       {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "饮血剑",
-          "斯特拉克的挑战护手",
-          "泰坦的坚决"
-        ],
-        "row": 0,
-        "col": 0
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
+        "champ": "塔里克",
+        "cost": 3,
         "carry": false,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "狂徒铠甲"
-        ],
-        "row": 0,
-        "col": 1
-      },
-      {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": true,
         "stars": 2,
         "items": [
           "石像鬼石板甲",
           "振奋盔甲",
-          "狂徒铠甲"
-        ],
-        "row": 0,
-        "col": 2
-      },
-      {
-        "champ": "魔沼蛙",
-        "cost": 1,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 0,
-        "col": 3
-      },
-      {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "蓝霸符",
-          "珠光护手",
-          "灭世者的死亡之帽"
-        ],
-        "row": 3,
-        "col": 3
-      }
-    ],
-    "roster": [
-      {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "蓝霸符",
-          "珠光护手",
-          "灭世者的死亡之帽"
+          "日炎斗篷"
         ]
       },
       {
-        "champ": "魔沼蛙",
-        "cost": 1,
+        "champ": "艾希",
+        "cost": 3,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "死亡之刃",
+          "无尽之刃",
+          "最后的轻语"
+        ]
+      },
+      {
+        "champ": "璐璐",
+        "cost": 3,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "大天使之杖",
+          "蓝霸符",
+          "朔极之矛"
+        ]
+      },
+      {
+        "champ": "辛德拉",
+        "cost": 2,
         "carry": false,
         "stars": 2,
         "items": []
       },
       {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "振奋盔甲",
-          "狂徒铠甲"
-        ]
-      },
-      {
-        "champ": "石甲虫",
-        "cost": 1,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "饮血剑",
-          "斯特拉克的挑战护手",
-          "泰坦的坚决"
-        ]
-      },
-      {
-        "champ": "锋喙鸟",
-        "cost": 1,
+        "champ": "约里克",
+        "cost": 2,
         "carry": false,
         "stars": 2,
-        "items": [
-          "石像鬼石板甲",
-          "狂徒铠甲"
-        ]
+        "items": []
       }
     ],
-    "hasStation": true,
+    "hasStation": false,
     "stat": {
-      "opScore": 0.4975236724519309
+      "opScore": 0.37891596246021664
     },
     "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。",
+    "selectionGuide": "开局艾希或璐璐来得顺，或野怪爆了大剑、眼泪就能走这套。重装与 Swiftstriker 羁绊顺优先，符文拿攻速暴击或 Arcanist 相关战力类。前排塔里克约里克容易二星，中期稳血后攒钱上八追双 C。",
+    "pickTips": "艾希是主 C，死亡之刃、无尽之刃、最后的轻语优先做满，放最后一排角落输出。璐璐副 C，大天使之杖叠法强、蓝霸符和朔极之矛保证回蓝频率。塔里克和约里克追二堆肉装，辛德拉补控制。艾希不来就先用希维尔带物理装过渡。"
   },
   {
-    "compId": "opgg-07d2f5a06ab8d04212b64df0419b7c8e",
-    "versionId": "set18",
-    "name": "裁决使 阿兹尔",
-    "alias": "Executioner Azir",
+    "compId": "opgg-a84491e2032af201eb1569add8fe12f4",
+    "versionId": "set19",
+    "name": "大触打击乐 德莱文",
+    "alias": "Illbeats Draven",
     "tier": "T1",
     "coreChampions": [
-      "拉姆斯",
-      "婕拉"
+      "布隆",
+      "德莱文"
     ],
     "traits": [
-      "婕拉 专属",
-      "花灵",
-      "处刑人",
-      "黑荆棘",
-      "召唤师",
-      "护卫",
-      "咒术师",
-      "灵狐",
-      "幽林"
+      "Illbeats19",
+      "Trickshot19",
+      "重装战士",
+      "Frontman19",
+      "Demon Vision19",
+      "KDA19",
+      "Pentakill19",
+      "Arcanist19",
+      "Encore19"
     ],
     "coreItems": [
       "石像鬼石板甲",
-      "石像鬼石板甲",
-      "日炎斗篷"
+      "坚定之心",
+      "狂徒铠甲"
     ],
     "earlyGame": "",
     "midGame": "",
@@ -1842,76 +979,98 @@
     "counteredBy": [],
     "stationMapUrl": "",
     "positionTip": "",
-    "aiComment": "婕拉是这套的输出核心，靠花灵与处刑人羁绊叠伤害；拉姆斯双石像鬼配日炎站在最前吃满第一波爆发，费德提克和索拉卡补控制与续航，维迦和提莫在后排补伤害。怕前排还没成型就被越过来切后排，也怕婕拉开局被集火。",
+    "aiComment": "以核心棋子为核心的Illbeats19、Trickshot19、重装战士体系（T1）。数据为 OP.GG 实时统计，具体运营请见站位与装备建议。",
+    "positions": [],
+    "roster": [
+      {
+        "champ": "布隆",
+        "cost": 3,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "石像鬼石板甲",
+          "坚定之心",
+          "狂徒铠甲"
+        ]
+      },
+      {
+        "champ": "德莱文",
+        "cost": 3,
+        "carry": true,
+        "stars": 2,
+        "items": [
+          "蓝霸符",
+          "无尽之刃",
+          "强袭者的链枷"
+        ]
+      }
+    ],
+    "hasStation": false,
+    "stat": {
+      "opScore": 0.3466702033466963
+    },
+    "source": "国服实测",
+    "updatedAt": "2026-12-07",
+    "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
+  },
+  {
+    "compId": "opgg-38ad6b24c6c85f85959210b3b6a0ab73",
+    "versionId": "set19",
+    "name": "非主流 奇亚娜",
+    "alias": "Renegade Qiyana",
+    "tier": "T1",
+    "coreChampions": [
+      "古拉加斯"
+    ],
+    "traits": [
+      "Renegade19",
+      "Heartsteel19",
+      "重装战士",
+      "Bodyguard19",
+      "True Damage19",
+      "Ionic Spark19",
+      "Prodigy19",
+      "Ocean Song19",
+      "KDA19"
+    ],
+    "coreItems": [
+      "冕卫",
+      "石像鬼石板甲",
+      "振奋盔甲"
+    ],
+    "earlyGame": "",
+    "midGame": "",
+    "lateGame": "",
+    "counters": [],
+    "counteredBy": [],
+    "stationMapUrl": "",
+    "positionTip": "",
+    "aiComment": "以古拉加斯为核心的Renegade19、Heartsteel19、重装战士体系（T1）。数据为 OP.GG 实时统计，具体运营请见站位与装备建议。",
     "positions": [
       {
-        "champ": "拉姆斯",
+        "champ": "古拉加斯",
         "cost": 3,
         "carry": true,
         "stars": 2,
         "items": [
+          "冕卫",
           "石像鬼石板甲",
-          "石像鬼石板甲",
-          "日炎斗篷"
+          "振奋盔甲"
         ],
         "row": 0,
-        "col": 3
+        "col": 1
       },
       {
-        "champ": "费德提克",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "离子火花",
-          "振奋盔甲",
-          "日炎斗篷"
-        ],
-        "row": 2,
-        "col": 2
-      },
-      {
-        "champ": "提莫",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 2,
-        "col": 3
-      },
-      {
-        "champ": "婕拉",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "莫雷洛秘典",
-          "朔极之矛",
-          "虚空之杖"
-        ],
-        "row": 3,
-        "col": 2
-      },
-      {
-        "champ": "伊泽瑞尔",
+        "champ": "凯南",
         "cost": 2,
         "carry": false,
         "stars": 2,
         "items": [],
-        "row": 3,
-        "col": 3
+        "row": 1,
+        "col": 6
       },
       {
-        "champ": "索拉卡",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": [],
-        "row": 3,
-        "col": 4
-      },
-      {
-        "champ": "维迦",
+        "champ": "艾克",
         "cost": 2,
         "carry": false,
         "stars": 2,
@@ -1922,75 +1081,37 @@
     ],
     "roster": [
       {
-        "champ": "维迦",
+        "champ": "凯南",
         "cost": 2,
         "carry": false,
         "stars": 2,
         "items": []
       },
       {
-        "champ": "提莫",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "拉姆斯",
+        "champ": "古拉加斯",
         "cost": 3,
         "carry": true,
         "stars": 2,
         "items": [
+          "冕卫",
           "石像鬼石板甲",
-          "石像鬼石板甲",
-          "日炎斗篷"
+          "振奋盔甲"
         ]
       },
       {
-        "champ": "费德提克",
-        "cost": 3,
-        "carry": false,
-        "stars": 2,
-        "items": [
-          "离子火花",
-          "振奋盔甲",
-          "日炎斗篷"
-        ]
-      },
-      {
-        "champ": "伊泽瑞尔",
+        "champ": "艾克",
         "cost": 2,
         "carry": false,
         "stars": 2,
         "items": []
-      },
-      {
-        "champ": "索拉卡",
-        "cost": 2,
-        "carry": false,
-        "stars": 2,
-        "items": []
-      },
-      {
-        "champ": "婕拉",
-        "cost": 2,
-        "carry": true,
-        "stars": 2,
-        "items": [
-          "莫雷洛秘典",
-          "朔极之矛",
-          "虚空之杖"
-        ]
       }
     ],
     "hasStation": true,
     "stat": {
-      "opScore": 0.3682462213239878
+      "opScore": 0.3192146946348587
     },
     "source": "国服实测",
-    "updatedAt": "2026-11-30",
-    "selectionGuide": "开局拉姆斯、费德提克这类前排牌顺，或野怪爆了锁子甲、负极斗篷就该考虑这套。前排成型快，中期很稳血；符文优先处刑人相关转职和加双抗的战力类，经济好就存钱上八找婕拉二星。",
-    "pickTips": "婕拉是这套的真核，八人口前别硬 D，用低费前排打工过渡。拉姆斯优先追二并给满肉装，双石像鬼配日炎能撑住开局爆发，他站得住婕拉才有输出环境。装备先保证前排两件再补婕拉的法强装；婕拉迟迟不来牌就转其他处刑人体系保血。",
+    "updatedAt": "2026-12-07",
     "sourceNote": "数据源：金铲铲国服 18.18.1_S18 实测 meta（非全球服 OP.GG）。国服与全球服存在数值/机制差异，榜单以国服为准。"
   },
   {
